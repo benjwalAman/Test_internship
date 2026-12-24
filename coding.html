@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+        display: flex;
+    flex-direction: column;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px 20px;
+           
+        }
+        nav{
+            display: flex;
+            gap: 25px;
+        }
+        nav a{
+            text-decoration: none;
+            color: blue;
+        }
+        main{
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            padding: 20px 16px;
+        }
+        .login-card{
+          
+            border: 2px solid black;
+            width: 400px;
+            padding: 30px;
+            height: 500px;
+            margin: 5px;
+            background-color: whitesmoke;
+            border-radius: 10px;
+            box-shadow: 2px 4px 15px rgb(0,0,0,0.3);
+            margin: 40px;
+        }
+        .login-card h2{
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .form-grp{
+            margin-bottom: 18px;
+        }
+
+        label{
+            margin-left: 20px;
+            font-weight: bolder;
+        }
+        .form-grp input:focus{
+            border:7px solid blue;
+        }
+        .rem-me{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 3px;
+
+        }
+        .submit{
+            width: 100%;
+        }
+        .submit button{
+            margin-top: 10px;
+            width: 100%;
+            padding: 12px;
+            color: black;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            display: flex;
+            justify-content: center;
+
+        }
+        .submit button:hover{
+            color: white;
+            background-color: black;
+            cursor: pointer;
+        }
+        .links{
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .links a{
+            color: blue;
+            text-decoration: none;
+        }
+        footer{
+            text-align: center;
+
+        }
+        @media (max-width:480px){
+            .login-card{
+                width: 100%;
+                padding: 16px;
+            }
+            .links{
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <H1><strong>GYAN BHANDAAR!!</strong></H1>
+    <nav>
+        <a href="#">HOME</a>
+        <a href="#">HELP</a>
+    </nav>
+<hr>
+<main>
+    <div class="login-card">
+    <h2>LOGIN</h2>
+    <form class="form" action="#" method="post">
+        <div class="form-grp">
+<label for="email">EMAIL:</label>
+<input type="email" id="email" name="email" placeholder="you@example.com" required> <br> <br>
+<label for="pass">PASSWORD</label>
+<input type="password" id="pass" name="pass" minlength="8" required> <br> <br>
+        </div>
+        <div class="rem-me">
+            <input type="checkbox" name="rem-me" id="remember">
+            <label for="remember">remember me</label>
+        </div>
+        <div class="submit">
+           <button type="submit">LOGIN</button>
+        </div>
+        <div class="links">
+            <a href="#" target="_blank" rel="noopener">Forget password</a>
+            <a href="#" target="_blank" rel="noopener">Create an account</a>
+        </div>
+    </form>
+    </div>
+</main>
+    </header>
+    <footer><p>@COPY RIGHT : 2026 MY WEBSITE HAVE COPY RIGHTS</p></footer>
+</body>
+</html>

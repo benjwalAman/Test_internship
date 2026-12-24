@@ -1,0 +1,29 @@
+21) the img tag should have the alternative which help the user to usderstand when there was no image loading
+thats why and also there is a js code in div container it should be like ->
+<img src="logo.png" alt ="logo">
+<div ><input type ="submit" value ="submit"></div>
+
+22) green because p have the highest specificity the .box selector , so it color would be green.
+ 
+ 23) i write only that snippet->    
+ <label for ="country" name="country"></label>
+ <select id ="country" name="country">
+ <option value="india" selected>INDIA </option>
+ <option value="usa" >USA </option>
+ <option value="uk" >UK</option>
+
+ 25) only write the snippet of the code ->
+ .cards{                          /// this is showing one column for mobile 
+    display: grid;
+    grid-template-colomn: 1fr;
+    gap:10px;
+ }
+ /// this is showing for 3 equal col.
+
+ @media only (min-width:768px){
+    .cards{
+        grid-template-colomn: 1fr 1fr 1fr;
+    }
+ }
+
+ 

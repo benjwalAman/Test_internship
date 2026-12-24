@@ -1,0 +1,42 @@
+1) d. It tells the browser to render the page in HTML5 standards mod
+reason-> it is standardize for html5
+2) c. <div>
+reason-> bcz it takes full width by default.
+3) a. <main>
+reason-> it is semantic element, its works as it named .
+4) b .  It connects the label to the input whose id matches its valu
+reason-> it labels the input attribute by links with the id that help for responsiove visible form type.
+5) d . GET
+reason it is a method of form that helps url encode.
+6) a . A disabled fieldʼs value is not sent when the form is submitted
+reason-> disabled is not sent bcz they cannot be edit and visible while readonly is visible on web page .
+7) c <img>
+reason-> it is in -default  
+8) b.  It is read by screen readers and shown if the image fails to load
+reason-> bcz this means alternative when the image is failed to load.
+9) a. It stops the new page from accessing the original page through window.opener
+reason- it still have connection btween original web page and creats the issue. 
+10) d. . Downloads the script in parallel and runs it after the HTML is parse
+reason-> bcz syncr do js download then execute parsing
+11) c. RED 
+reason-> bcz id have highest specificity.
+12) b . blue , because it comes later
+reason-> by checking ordering (rule cascade/specificity).
+13) d. 250px.
+reason-> content box add all values .while border box does not.
+14) c. 200px
+reason-> border box having the all padding and and border .
+15) c. visibility: hidden hides the element but keeps its space
+reason-> display none will disappear from the page  .
+16) b. Its nearest ancestor that has a position other than static
+reason -> bcz it  relative the the its nearest ancestor position like relative ,sticky if none exist it uses initial.
+17) a. A. display: flex; justify-content: center; align-items: center
+reason-> bcz justify content align the child to the horizontally center and align-item  does vertically center 
+they both are property of flex-box.
+18) c. 3 column of equal width.
+reason-> it is a property( 3 col of equal fraction(1fr)).
+19) d. . The root ( <html> ) elementʼs font size.
+reason->it take by default (1rem=16px) of root size.
+20) b . On screens 768px wide or wide
+reason-> bcz when we upscale min size the size of the display it should be 768px and wider for it
+ 
